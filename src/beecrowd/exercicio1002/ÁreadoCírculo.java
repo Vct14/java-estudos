@@ -8,6 +8,7 @@ public class ÁreadoCírculo {
 		Scanner sc = new Scanner(System.in);
 		
 		double R = sc.nextDouble();
+		sc.close();
 		
 		double N;
 		double area = (double) (N = 3.14159) * Math.pow(R, 2);
