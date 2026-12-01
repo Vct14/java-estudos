@@ -8,6 +8,7 @@ public class exer03 {
 		Scanner sc = new Scanner (System.in);
 		
 		int minutos = sc.nextInt();
+		sc.close();
 		
 		double conta = 50.0;
 		if (minutos > 100) {
