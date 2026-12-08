@@ -18,7 +18,7 @@ public class Intervalo {
 		else if (X > 25 &&  X <= 50) {
 			System.out.println("Intervalo (25,50]");
 		}
-		else if (X >= 75 && X <= 100) {
+		else if (X > 75 && X <= 100) {
 			System.out.println("Intervalo (75,100]");
 		}
 		else {
