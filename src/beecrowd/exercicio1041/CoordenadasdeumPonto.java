@@ -25,8 +25,14 @@ public class CoordenadasdeumPonto {
 		else if (X < 0 && Y < 0) {
 			System.out.println("Q3");
 		}
-		else {
+		else if (X > 0 && Y < 0) {
 			System.out.println("Q4");
+		}
+		else if (X == 0) {
+			System.out.println("Eixo Y");
+		}
+		else if (Y == 0) {
+			System.out.println("Eixo X");
 		}
 	}
 
